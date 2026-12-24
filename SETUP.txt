@@ -1,0 +1,19 @@
+BEYOND PLACEMENT — VERSION 2
+PRIVATE DEVELOPMENT PROTOTYPE. FICTIONAL DATA ONLY.
+
+QUICK PREVIEW
+Extract the ZIP. Double-click index.html. Keep all files together. All seven pages and demo features work without a server. Nothing is saved or uploaded. A local photo preview is optional. Do not enter real stories or identifying details.
+
+GITHUB
+Open your existing beyond-placement repository. Keep it private for development. On the Code tab, choose Add file > Upload files. Select all extracted files (not the ZIP or outer folder). Commit to main with the message 'Build Beyond Placement version 2'. This replaces the old index.html. You do not need Enterprise or Pages to store the files. The Python server is optional and does not run on GitHub Pages.
+
+OPTIONAL REAL LOCAL AI (advanced; fictional examples only)
+Install Python 3 and Ollama from their official websites. Open a terminal and run:
+  ollama pull llama3.2:3b
+Ensure Ollama is running locally. In the extracted website folder open a terminal and run:
+  py local_ai.py
+If py is unavailable, use python local_ai.py or python3 local_ai.py.
+Open http://127.0.0.1:8765 and go to Share your story. Fill the fictional example and choose Try optional local AI. The model runs on your own machine; the web server binds only to loopback. The local model integration is optional and has not been tested against a running model in this environment. Do not enable network access or use real cases. No external API key required. Stop with Ctrl+C.
+
+PRODUCTION REQUIREMENTS
+This is not a real reporting service. Before launch: secure backend, separate restricted contact and evidence storage, authenticated moderation, redaction, consent/revocation and deletion, safeguards for minors, invitation-only case circles, abuse reporting and legal/privacy review. No unmoderated live video or public case identifiers. AI suggestions must be reviewed and never treated as facts or used to rank people. Polls and examples are fictional; statistics are not representative.
