@@ -263,3 +263,6 @@ The goal is to ensure that what happened can help change what happens next.
 
 ## V3 campaign update
 Upload all extracted files to the existing repository root. GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root). Community and submissions remain fictional local previews. No live database, bill feed or video URL is configured. The evidence explorer is a curated snapshot. The local Python service is not supported by GitHub Pages.
+
+## Accountability page
+The public index starts empty. The site maintainer can update accountability-records.json after reviewing public official records. Fields: name, agency, state, role, status, date, caseNumber, summary, disposition, source (public URL). No automatic submissions or verification.
